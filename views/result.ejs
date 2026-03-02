@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cocktail Result</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<% if (typeof drink !== 'undefined') { %>
+
+  <h1><%= drink.strDrink %></h1>
+
+<img src="<%= drink.strDrinkThumb %>" class="drink-img">
+
+<h2>Ingredients</h2>
+<ul class="ingredients">
+  <% ingredients.forEach(item => { %>
+    <li>
+      <strong><%= item.measure %></strong> <%= item.name %>
+    </li>
+  <% }) %>
+</ul>
+
+<h2>Instructions</h2>
+<p class="instructions"><%= drink.strInstructions %></p>
+<% } %>
+<a href="/" class="back-btn">Back</a>
+
+
+</body>
+</html>

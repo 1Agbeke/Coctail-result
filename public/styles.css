@@ -1,0 +1,52 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #1f1c2c, #928dab);
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 40px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.drink-img {
+  width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  margin-bottom: 20px;
+}
+
+.ingredients {
+  list-style: none;
+  padding: 0;
+}
+
+.ingredients li {
+  margin: 8px 0;
+  font-size: 1.1rem;
+}
+
+.instructions {
+  max-width: 600px;
+  margin: 20px auto;
+  line-height: 1.6;
+}
+
+button, .back-btn {
+  padding: 10px 20px;
+  background: #ff7e5f;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+button:hover, .back-btn:hover {
+  background: #feb47b;
+}
